@@ -1,0 +1,14 @@
+:root{
+  --brown-900:#111111;
+  --brown-700:#222222;
+  --cream:#ffffff;
+  --accent:#6b6b6b;
+  --muted:#999999;
+}
+body{background:var(--cream);color:var(--brown-900);font-family:system-ui,Arial}
+.site-header{background:transparent;border-bottom:none}
+.menu-card{background:transparent;box-shadow:none;border:1px solid #eee}
+.btn{border:none;background:transparent;color:var(--brown-900)}
+.btn.primary{background:var(--accent);color:#fff}
+.gallery-grid img{height:160px;object-fit:cover;border-radius:4px}
+.footer-inner{flex-direction:column;gap:6px}
